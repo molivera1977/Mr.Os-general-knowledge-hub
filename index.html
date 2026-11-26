@@ -7,7 +7,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap">
-    <link rel="stylesheet" href="style.css?v=gk-print1-staff1-assign1">
+    <link rel="stylesheet" href="style.css?v=gk-print1-staff1-assign1-tw1">
 </head>
 <body>
 
@@ -53,6 +53,14 @@
             <button class="btn btn-civics" onclick="confirmStart('civics')">🏛️ Civics & Gov</button>
             <button class="btn btn-math" onclick="confirmStart('math')">➕ Math</button>
             <button class="btn btn-ela" onclick="confirmStart('ela')">📚 Language Arts</button>
+            <!-- 📝 Test Words (11/26): inside this same box, so Mr. O's quiz banner and the guest cards hide them too -->
+            <p class="tw-head">📝 Test Words <span>Words you will see in test questions</span></p>
+            <button class="btn btn-twmath1" onclick="confirmStart('twmath1')">➕ Question Words</button>
+            <button class="btn btn-twmath2" onclick="confirmStart('twmath2')">➕ Numbers &amp; Fractions</button>
+            <button class="btn btn-twmath3" onclick="confirmStart('twmath3')">➕ Shapes &amp; Measuring</button>
+            <button class="btn btn-twread1" onclick="confirmStart('twread1')">📚 Reading Questions</button>
+            <button class="btn btn-twread2" onclick="confirmStart('twread2')">📚 Author &amp; Story</button>
+            <button class="btn btn-twread3" onclick="confirmStart('twread3')">📚 Writing &amp; Research</button>
         </div>
 
         <button class="btn btn-home" style="margin-top: 25px;" onclick="toggleScores()">🏆 View Past Scores</button>
@@ -164,19 +172,26 @@
      of speech.js's own readings; kokoro-voice.js plays them in place of the device voice (Marcos 11/15: "Do RAD and the
      General Knowledge Hub tonight"). The list = site-tests gk-kokoro.spec.js (KOKORO_LIST), recorded by
      kokoro-voice/make_ava_kokoro.py. A line with no recording is said by the device voice. Before next-waits.js. -->
-<script src="kokoro/lines.js?v=46f71af7"></script>
+<script src="kokoro/lines.js?v=92a94acd"></script>
 <script src="kokoro-voice.js?v=ks1116"></script>
 <script src="next-waits.js?v=1" data-hold='#next-btn'></script>
-<script src="data/geography.js?v=gk-pics1"></script>
-<script src="data/civics.js?v=gk-pics2"></script>
-<script src="data/math.js?v=gk-pics1"></script>
-<script src="data/ela.js?v=gk-pics2"></script>
-<script src="speech.js?v=gk-fresh1-r82-voice1"></script>
-<script src="script.js?v=gk-pics2-assign1-signin1-rn2"></script>
-<script src="saving.js?v=20261013sh2-roster24-assign1-signin1-rn2"></script>
+<script src="data/geography.js?v=tw1"></script>
+<script src="data/civics.js?v=tw1"></script>
+<script src="data/math.js?v=tw1"></script>
+<script src="data/ela.js?v=tw1"></script>
+<!-- 📝 Test Words (11/26): 6 quizzes of the words the Grade 4 tests use in their questions -->
+<script src="data/twmath1.js?v=tw1"></script>
+<script src="data/twmath2.js?v=tw1"></script>
+<script src="data/twmath3.js?v=tw1"></script>
+<script src="data/twread1.js?v=tw1"></script>
+<script src="data/twread2.js?v=tw1"></script>
+<script src="data/twread3.js?v=tw1"></script>
+<script src="speech.js?v=gk-fresh1-r82-voice1-tw1"></script>
+<script src="script.js?v=gk-pics2-assign1-signin1-rn2-tw1"></script>
+<script src="saving.js?v=20261013sh2-roster24-assign1-signin1-rn2-tw1"></script>
 <!-- 📌 quizzes Mr. O assigns from the Teacher Dashboard (11/16): after saving.js (the roster, the sheet, the sign-in) -->
-<script src="assign.js?v=3"></script>
-<script src="teacher.js?v=gk-print1-staff1-signin1"></script>
+<script src="assign.js?v=4"></script>
+<script src="teacher.js?v=gk-print1-staff1-signin1-tw1"></script>
 
 </body>
 </html>

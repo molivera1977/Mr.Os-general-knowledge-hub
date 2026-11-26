@@ -3,6 +3,7 @@
  * Each quiz is sent to Mr. O's Google Sheet (same one as the Math Fact
  * Review sites) and shows up in the Teacher Dashboard. One tab per subject:
  *   gk-geography | gk-civics | gk-math | gk-ela
+ *   📝 Test Words (11/26): gk-twmath1..3 | gk-twread1..3
  */
 
 const SHEET_URL = 'https://script.google.com/macros/s/AKfycbzv8CWv1yyi8NeH04now9UxVL4IZm5yMqqsEGMcgGdrcAOWVB-aSp5siTvSSJXIUpzFMA/exec';
@@ -13,9 +14,13 @@ const GAME_KEYS = {
     geography: 'gk-geography',
     civics: 'gk-civics',
     math: 'gk-math',
-    ela: 'gk-ela'
+    ela: 'gk-ela',
+    // 📝 Test Words (11/26): each its own tab — the sheet makes a tab the first time a game saves
+    twmath1: 'gk-twmath1', twmath2: 'gk-twmath2', twmath3: 'gk-twmath3',
+    twread1: 'gk-twread1', twread2: 'gk-twread2', twread3: 'gk-twread3'
 };
 const SUBJECT_KEYS = { "Geography": 'geography', "Civics": 'civics', "Math": 'math', "Language Arts": 'ela' };
+Object.entries(TEST_WORDS).forEach(([key, t]) => { SUBJECT_KEYS[t.name] = key; });   // TEST_WORDS: script.js
 
 // ⚠️ ROSTER SYNC — keep identical to the Teacher Dashboard ROSTER
 // and every other student-facing activity.

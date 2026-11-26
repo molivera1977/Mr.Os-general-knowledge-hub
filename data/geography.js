@@ -278,5 +278,96 @@ const geographyData = [
       { "text": "A city has houses, but a town has no houses.", "rationale": "Explanation: Cities and towns both have houses where people live.", "isCorrect": false },
       { "text": "A town is a kind of country.", "rationale": "Explanation: A town is much smaller than a country. A country has many cities and towns in it.", "isCorrect": false }
     ]
+  },
+  {
+    "questionNumber": 23,
+    "question": "California is on the west side of our country. Which ocean is next to it?",
+    "hint": "It is the biggest ocean on Earth.",
+    "image": "img/questions/geo-pacific-ocean.svg",
+    "imageAlt": "Water wave",
+    "answerOptions": [
+      { "text": "The Pacific Ocean", "rationale": "Explanation: The Pacific is on our west side. It is the biggest ocean on Earth.", "isCorrect": true },
+      { "text": "The Arctic Ocean", "rationale": "Explanation: The Arctic is far up north. It is cold and icy.", "isCorrect": false },
+      { "text": "The Indian Ocean", "rationale": "Explanation: The Indian Ocean is far away, by India.", "isCorrect": false },
+      { "text": "Long Island Sound", "rationale": "Explanation: Long Island Sound is by Connecticut, on the east side.", "isCorrect": false }
+    ]
+  },
+  {
+    "questionNumber": 24,
+    "question": "Many maps have a compass rose. It has the letters N, E, S and W. What does it show?",
+    "hint": "Never Eat Soggy Waffles!",
+    "image": "img/questions/geo-compass-rose.svg",
+    "imageAlt": "Compass",
+    "answerOptions": [
+      { "text": "How far away places are", "rationale": "Explanation: A map scale shows how far. A compass rose shows directions.", "isCorrect": false },
+      { "text": "Which way is north, east, south and west", "rationale": "Explanation: A compass rose shows directions. N is north, E is east, S is south, and W is west.", "isCorrect": true },
+      { "text": "Where the roses grow", "rationale": "Explanation: Silly! It is called a rose, but it is not a flower.", "isCorrect": false },
+      { "text": "What time it is", "rationale": "Explanation: A clock shows time. A compass rose shows directions.", "isCorrect": false }
+    ]
+  },
+  {
+    "questionNumber": 25,
+    "question": "A map has a small box. It tells what each little picture on the map means. What is the box called?",
+    "hint": "Look in a corner of the map. This box helps you read the pictures.",
+    "image": "img/questions/geo-map-key.svg",
+    "imageAlt": "World map",
+    "answerOptions": [
+      { "text": "The compass rose", "rationale": "Explanation: The compass rose shows directions, not what the pictures mean.", "isCorrect": false },
+      { "text": "The title", "rationale": "Explanation: The title tells what the whole map is about.", "isCorrect": false },
+      { "text": "The map key", "rationale": "Explanation: The map key tells what each picture means. A tiny tree might mean a park. Some people call it a legend.", "isCorrect": true },
+      { "text": "The equator", "rationale": "Explanation: The equator is a pretend line around the middle of the Earth.", "isCorrect": false }
+    ]
+  },
+  {
+    "questionNumber": 26,
+    "question": "Hawaii is made of islands. What is an island?",
+    "hint": "Picture a beach. Where is the water?",
+    "image": "img/questions/geo-island.svg",
+    "imageAlt": "Desert island",
+    "answerOptions": [
+      { "text": "Water with land all around it", "rationale": "Explanation: Water with land all around it is a lake.", "isCorrect": false },
+      { "text": "A very tall pile of land", "rationale": "Explanation: A very tall pile of land is a mountain.", "isCorrect": false },
+      { "text": "A long river", "rationale": "Explanation: A river is moving water, not land.", "isCorrect": false },
+      { "text": "Land with water all around it", "rationale": "Explanation: An island is land with water all around it. You need a boat or a plane to get there.", "isCorrect": true }
+    ]
+  },
+  {
+    "questionNumber": 27,
+    "question": "Florida sticks out into the sea. It has water on 3 sides. What is land like that called?",
+    "hint": "It is almost an island. But one side still touches land.",
+    "image": "img/questions/geo-peninsula.svg",
+    "imageAlt": "Palm tree",
+    "answerOptions": [
+      { "text": "An island", "rationale": "Explanation: An island has water on ALL sides. Florida has water on 3 sides.", "isCorrect": false },
+      { "text": "A peninsula", "rationale": "Explanation: A peninsula has water on 3 sides. Florida is one!", "isCorrect": true },
+      { "text": "A desert", "rationale": "Explanation: A desert is a dry place with little rain.", "isCorrect": false },
+      { "text": "A valley", "rationale": "Explanation: A valley is low land between hills.", "isCorrect": false }
+    ]
+  },
+  {
+    "questionNumber": 28,
+    "question": "The United States is split into big parts called regions. Connecticut is in which region?",
+    "hint": "We are in the north part of the country. We are on the east side too.",
+    "image": "img/questions/geo-the-northeast.svg",
+    "imageAlt": "Maple leaf",
+    "answerOptions": [
+      { "text": "The Southwest", "rationale": "Explanation: The Southwest is far away. Arizona is there. It is hot and dry.", "isCorrect": false },
+      { "text": "The Midwest", "rationale": "Explanation: The Midwest is in the middle of the country. Ohio is there.", "isCorrect": false },
+      { "text": "The West", "rationale": "Explanation: The West is by the Pacific Ocean. California is there.", "isCorrect": false },
+      { "text": "The Northeast", "rationale": "Explanation: We live in the Northeast. It is the north and east part of the country.", "isCorrect": true }
+    ]
+  },
+  {
+    "questionNumber": 29,
+    "question": "There are 7 continents. Which one is the biggest?",
+    "hint": "China and India are on it.",
+    "image": "img/questions/geo-asia-the-biggest-continent.svg",
+    "imageAlt": "Globe with meridians",
+    "answerOptions": [
+      { "text": "North America", "rationale": "Explanation: We live in North America. It is big, but Asia is bigger.", "isCorrect": false },
+      { "text": "Australia", "rationale": "Explanation: Australia is the smallest one.", "isCorrect": false },
+      { "text": "Asia", "rationale": "Explanation: Asia is the biggest. It has the most people too.", "isCorrect": true },
+      { "text": "Antarctica", "rationale": "Explanation: Antarctica is the coldest. It is all ice.", "isCorrect": false }
+    ]
   }
 ];

@@ -9,7 +9,14 @@ const TEACHER_SUBJECTS = [
     { key: 'geography', label: '🌍 Geography' },
     { key: 'civics',    label: '🏛️ Civics & Gov' },
     { key: 'math',      label: '➕ Math' },
-    { key: 'ela',       label: '📚 Language Arts' }
+    { key: 'ela',       label: '📚 Language Arts' },
+    // 📝 Test Words (11/26)
+    { key: 'twmath1',   label: '📝 Question Words' },
+    { key: 'twmath2',   label: '📝 Numbers & Fractions' },
+    { key: 'twmath3',   label: '📝 Shapes & Measuring' },
+    { key: 'twread1',   label: '📝 Reading Questions' },
+    { key: 'twread2',   label: '📝 Author & Story' },
+    { key: 'twread3',   label: '📝 Writing & Research' }
 ];
 
 let teacherSubject = 'geography';
@@ -104,7 +111,7 @@ function renderTeacherReview() {
 }
 
 /* THE TEACHER/ADMIN GUEST LINK (share.js v9, Marcos 11/16: "do it for GK hub"). It arrives on this page with share.js's
-   two big buttons in place of the four subjects: 🎒 Student guest shows the subjects (the quizzes the way a student takes
+   two big buttons in place of the subjects: 🎒 Student guest shows the subjects (the quizzes the way a student takes
    them, as Guest), 🧑‍🏫 Teacher / admin guest opens Teacher Mode, the answer key, with no PIN; ← Back comes back to the
    two buttons. The cards' lines are this hub's own (SHARE_CARDS): its Teacher Mode is the answer key, nothing more.
    The student guest link (?share=mro) and the students' page are unchanged. Nothing is saved or sent (share.js). */
@@ -124,12 +131,12 @@ function guestPickSubject() {
     window.SHARE_OPEN_TEACHER = () => openTeacherMode();
     window.SHARE_CARDS = {
         student: [
-            ['\u{1F513}', 'Every quiz open', 'No sign-in. All four subjects.'],
+            ['\u{1F513}', 'Every quiz open', 'No sign-in. All 10 quizzes, Test Words too.'],
             ['\u2714\uFE0F', 'The right answer and why', 'After each question, and the score at the end.'],
             ['\u{1F6E1}\uFE0F', 'Nothing is saved', 'No scores go to Mr. O.']
         ],
         teacher: [
-            ['\u2705', 'Answer key', 'All four quizzes, every question: the right answer and why, and the hint. Printable.']
+            ['\u2705', 'Answer key', 'All 10 quizzes, every question: the right answer and why, and the hint. Printable.']
         ]
     };
 })();

@@ -40,18 +40,28 @@ const FRACTION_NAMES = {
     8: ['eighth', 'eighths'], 9: ['ninth', 'ninths'], 10: ['tenth', 'tenths'],
     12: ['twelfth', 'twelfths']
 };
-const SYMBOL_WORDS = { '+': 'plus', '=': 'equals', '×': 'times', '÷': 'divided by', '−': 'minus' };
+const SYMBOL_WORDS = { '+': 'plus', '=': 'equals', '×': 'times', '÷': 'divided by', '−': 'minus', '□': 'blank' };
+// 📝 Test Words (11/26): a mark shown on its own, like "( ? )" or "(')", is not said ("A question mark ( ? )")
+const SILENT_MARKS = /^[(),.?!'’]+$/;
 
 /* What one shown word should SAY. Symbols are spoken as words (a math site
-   that drops "+" reads "5 4 9"), and 3/4 is read "3 fourths". */
-function spokenForm(word) {
+   that drops "+" reads "5 4 9"), and 3/4 is read "3 fourths". `prev` is the word
+   before it: 12 > 9 is "12 is greater than 9", and 3 1/4 is "3 and 1 fourth". */
+function spokenForm(word, prev = '') {
     if (SYMBOL_WORDS[word]) return SYMBOL_WORDS[word];
-    const frac = word.match(/^(\d+)\/(\d+)([.,!?;:]*)$/);
-    if (frac && FRACTION_NAMES[frac[2]]) {
-        const n = Number(frac[1]);
-        return `${n} ${FRACTION_NAMES[frac[2]][n === 1 ? 0 : 1]}${frac[3]}`;
+    const afterNumber = /^\d[\d,]*$/.test(prev);
+    if (word === '>' || word === '<') return `${afterNumber ? 'is ' : ''}${word === '>' ? 'greater' : 'less'} than`;
+    if (SILENT_MARKS.test(word)) return '';
+    const shown = word.match(/^\([+=×÷−□<>]\)([.,!?;:]*)$/);   // a sign shown in ( ), as in "an equal sign (=)": not said again
+    if (shown) return shown[1];
+    const frac = word.match(/^(\(?)(\d+)\/(\d+)(\)?[.,!?;:]*)$/);   // 3/4, and "(1/4)." in ( ) too
+    if (frac && FRACTION_NAMES[frac[3]]) {
+        const n = Number(frac[2]);
+        return `${afterNumber ? 'and ' : ''}${frac[1]}${n} ${FRACTION_NAMES[frac[3]][n === 1 ? 0 : 1]}${frac[4]}`;
     }
-    return word;
+    const dict = word.match(/^\(v\.\)([.,!?;:]*)$/);   // a dictionary's "(v.)": the letter V, not "five"
+    if (dict) return `V${dict[1]}`;
+    return word.replace(/¹/g, ' 1');                    // a footnote mark: "burrow¹" is "burrow 1"
 }
 
 /* Fill el with one span per word, so each can light up on its own. */
@@ -99,7 +109,7 @@ const gkSpeech = {
 
         // `lead` is said first without a word to light (e.g. "Correct!").
         const lead = target.dataset.lead ? target.dataset.lead + ' ' : '';
-        const says = spans.map(w => spokenForm(w.textContent));
+        const says = spans.map((w, i) => spokenForm(w.textContent, i ? spans[i - 1].textContent : ''));
         const starts = []; let at = lead.length;
         says.forEach(t => { starts.push(at); at += t.length + 1; });
         const text = lead + says.join(' ');

@@ -9,7 +9,23 @@ const quizData = {
     geography: typeof geographyData !== 'undefined' ? geographyData : [],
     civics: typeof civicsData !== 'undefined' ? civicsData : [],
     math: typeof mathData !== 'undefined' ? mathData : [],
-    ela: typeof elaData !== 'undefined' ? elaData : []
+    ela: typeof elaData !== 'undefined' ? elaData : [],
+    // 📝 Test Words (11/26): words the Grade 4 tests use in their questions
+    twmath1: typeof twmath1Data !== 'undefined' ? twmath1Data : [],
+    twmath2: typeof twmath2Data !== 'undefined' ? twmath2Data : [],
+    twmath3: typeof twmath3Data !== 'undefined' ? twmath3Data : [],
+    twread1: typeof twread1Data !== 'undefined' ? twread1Data : [],
+    twread2: typeof twread2Data !== 'undefined' ? twread2Data : [],
+    twread3: typeof twread3Data !== 'undefined' ? twread3Data : []
+};
+// Each quiz's name in the score list and on the quiz banner (the 4 GK quizzes keep their own names below)
+const TEST_WORDS = {
+    twmath1: { name: "Question Words",      icon: "➕" },
+    twmath2: { name: "Numbers & Fractions", icon: "➕" },
+    twmath3: { name: "Shapes & Measuring",  icon: "➕" },
+    twread1: { name: "Reading Questions",   icon: "📚" },
+    twread2: { name: "Author & Story",      icon: "📚" },
+    twread3: { name: "Writing & Research",  icon: "📚" }
 };
 
 let currentQuiz = [];
@@ -29,7 +45,7 @@ const SUBJECT_ICONS = { geography: "🌍", civics: "🏛️", math: "➕", ela: 
 
 function setQuizTheme(subjectKey) {
     document.getElementById('quiz-screen').dataset.subject = subjectKey || "";
-    document.getElementById('quiz-icon').textContent = SUBJECT_ICONS[subjectKey] || "⭐";
+    document.getElementById('quiz-icon').textContent = SUBJECT_ICONS[subjectKey] || (TEST_WORDS[subjectKey] || {}).icon || "⭐";
 }
 
 window.onload = function () {
@@ -73,8 +89,14 @@ function showFirstScreen() {
 function ownSavedTry() {
     try {
         const s = JSON.parse(localStorage.getItem('savedQuizProgress'));
-        return s && studentName && s.studentName === studentName ? s : null;
+        return s && studentName && s.studentName === studentName && sameQuizNow(s) ? s : null;
     } catch (e) { return null; }
+}
+/* A try saved before its quiz changed (11/26: Test Words moved questions out, new ones came in) is not offered:
+   it would finish with the old questions and the old total. */
+function sameQuizNow(s) {
+    const key = typeof SUBJECT_KEYS !== 'undefined' ? SUBJECT_KEYS[s.subject] : null;
+    return !!(key && quizData[key] && Array.isArray(s.quizArray) && s.quizArray.length === quizData[key].length);
 }
 
 // --- 2. Randomization ---
@@ -156,6 +178,7 @@ function resumeQuiz() {
         "Math": "Math Quiz",
         "Language Arts": "Language Arts Quiz"
     };
+    Object.values(TEST_WORDS).forEach(t => { titles[t.name] = `Test Words: ${t.name}`; });
     document.getElementById('quiz-title').innerText = titles[currentSubjectName] || "Quiz";
     setQuizTheme(SUBJECT_KEYS[currentSubjectName]);
     streak = 0;
@@ -197,7 +220,7 @@ function startQuiz(subject, assignment = null) {
     score = 0;
 
     const titles = { geography: "Geography", civics: "Civics", math: "Math", ela: "Language Arts" };
-    currentSubjectName = titles[subject];
+    currentSubjectName = titles[subject] || TEST_WORDS[subject].name;
     gkBeginSession(subject);
 
     document.getElementById('welcome-screen').style.display = 'none';
@@ -211,7 +234,7 @@ function startQuiz(subject, assignment = null) {
         math: "Math Quiz",
         ela: "Language Arts Quiz"
     };
-    document.getElementById('quiz-title').innerText = displayTitles[subject];
+    document.getElementById('quiz-title').innerText = displayTitles[subject] || `Test Words: ${TEST_WORDS[subject].name}`;
     setQuizTheme(subject);
     streak = 0;
 

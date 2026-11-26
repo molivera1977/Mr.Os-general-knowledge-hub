@@ -27,32 +27,6 @@ const elaData = [
   },
   {
     "questionNumber": 3,
-    "question": "What is the main idea of a story?",
-    "hint": "Think of a big umbrella. It covers the whole book.",
-    "image": "img/questions/ela-main-idea.svg",
-    "imageAlt": "An umbrella over three small boxes",
-    "answerOptions": [
-      { "text": "The name of the person who wrote the book.", "rationale": "Explanation: That is the author.", "isCorrect": false },
-      { "text": "The small facts on each page.", "rationale": "Explanation: Those are details. They help the main idea.", "isCorrect": false },
-      { "text": "What the story is mostly about.", "rationale": "Explanation: The main idea is the big point of the whole story.", "isCorrect": true },
-      { "text": "Where the story takes place.", "rationale": "Explanation: That is the setting.", "isCorrect": false }
-    ]
-  },
-  {
-    "questionNumber": 4,
-    "question": "A fact is true. You can check it. Which sentence is a fact?",
-    "hint": "Could some people say 'No, I do not think so'? Then it is not a fact.",
-    "image": "img/questions/ela-fact.svg",
-    "imageAlt": "A bird, a magnifying glass and a check mark",
-    "answerOptions": [
-      { "text": "Apples are the best fruit.", "rationale": "Explanation: This is an opinion. Some kids like grapes more.", "isCorrect": false },
-      { "text": "School is the most fun place to be.", "rationale": "Explanation: This is an opinion. Not all kids feel the same way.", "isCorrect": false },
-      { "text": "Birds have feathers.", "rationale": "Explanation: This is a fact. You can look at a bird and see it is true.", "isCorrect": true },
-      { "text": "Pizza is the best dinner.", "rationale": "Explanation: This is an opinion. It is about what you like to eat.", "isCorrect": false }
-    ]
-  },
-  {
-    "questionNumber": 5,
     "question": "What are synonyms?",
     "hint": "Think of 'small' and 'tiny.' How are they alike?",
     "image": "img/questions/ela-synonym.svg",
@@ -65,7 +39,7 @@ const elaData = [
     ]
   },
   {
-    "questionNumber": 6,
+    "questionNumber": 4,
     "question": "What are antonyms?",
     "hint": "Think of 'hot' and 'cold.' How are they different?",
     "image": "img/questions/ela-antonym.svg",
@@ -78,7 +52,7 @@ const elaData = [
     ]
   },
   {
-    "questionNumber": 7,
+    "questionNumber": 5,
     "question": "A simile compares two things. It uses the word 'like' or 'as.' Which one is a simile?",
     "hint": "Look for 'like' or 'as' in each one.",
     "image": "img/questions/ela-simile.svg",
@@ -91,7 +65,7 @@ const elaData = [
     ]
   },
   {
-    "questionNumber": 8,
+    "questionNumber": 6,
     "question": "What is the setting of a story?",
     "hint": "A story is about a dragon. He lives in a dark cave long ago. Is that who, where, or what?",
     "image": "img/questions/ela-setting.svg",
@@ -104,7 +78,7 @@ const elaData = [
     ]
   },
   {
-    "questionNumber": 9,
+    "questionNumber": 7,
     "question": "What is the plot of a story?",
     "hint": "Think about the beginning, the middle, and the end.",
     "image": "img/questions/ela-plot.svg",
@@ -117,20 +91,7 @@ const elaData = [
     ]
   },
   {
-    "questionNumber": 10,
-    "question": "What does it mean to make an inference?",
-    "hint": "Think: Clues in the book + What you know = Inference.",
-    "image": "img/questions/ela-inference.svg",
-    "imageAlt": "Magnifying glass plus brain equals light bulb",
-    "answerOptions": [
-      { "text": "To read the story as fast as you can.", "rationale": "Explanation: Reading fast is not an inference.", "isCorrect": false },
-      { "text": "To copy a sentence from the book.", "rationale": "Explanation: That is a quote. You are not figuring anything out.", "isCorrect": false },
-      { "text": "To guess the end of a story before you start.", "rationale": "Explanation: That is a prediction.", "isCorrect": false },
-      { "text": "To use clues and what you know to figure out what the book does not say.", "rationale": "Explanation: An inference is a smart guess. You use clues to find what is not said.", "isCorrect": true }
-    ]
-  },
-  {
-    "questionNumber": 11,
+    "questionNumber": 8,
     "question": "What are context clues?",
     "hint": "Think of a detective. A detective finds clues to solve a puzzle.",
     "image": "img/questions/ela-context.svg",
@@ -143,7 +104,7 @@ const elaData = [
     ]
   },
   {
-    "questionNumber": 12,
+    "questionNumber": 9,
     "question": "An adjective is a word that tells what something is like. Which word in this sentence is an adjective? 'The fluffy cat napped on the rug.'",
     "hint": "Ask: What kind of cat is it?",
     "image": "img/questions/ela-adjective.svg",
@@ -156,7 +117,7 @@ const elaData = [
     ]
   },
   {
-    "questionNumber": 13,
+    "questionNumber": 10,
     "question": "An adverb tells how someone does an action. Which word in this sentence is an adverb? 'The student walked quietly down the hall.'",
     "hint": "Ask: How did the student walk? Many adverbs end in 'ly.'",
     "image": "img/questions/ela-adverb.svg",
@@ -169,33 +130,7 @@ const elaData = [
     ]
   },
   {
-    "questionNumber": 14,
-    "question": "What is a supporting detail?",
-    "hint": "Think of a table. The legs hold up the top. The top is the main idea.",
-    "image": "img/questions/ela-detail.svg",
-    "imageAlt": "A table: the top says main idea, the legs have question marks",
-    "answerOptions": [
-      { "text": "A fact or example that tells more about the main idea.", "rationale": "Explanation: Details hold up the main idea. They tell you more about it.", "isCorrect": true },
-      { "text": "The first sentence of each paragraph.", "rationale": "Explanation: The first sentence often tells the main idea. It is not always a detail.", "isCorrect": false },
-      { "text": "The title of the story.", "rationale": "Explanation: The title is the name of the story. It is not a detail.", "isCorrect": false },
-      { "text": "Any fact, even one that has nothing to do with the main idea.", "rationale": "Explanation: A supporting detail must help the main idea. A fact that does not help is not one.", "isCorrect": false }
-    ]
-  },
-  {
-    "questionNumber": 15,
-    "question": "An opinion is what a person thinks or feels. Not all people agree. Which sentence is an opinion?",
-    "hint": "Could some people disagree with it? Then it is an opinion.",
-    "image": "img/questions/ela-opinion.svg",
-    "imageAlt": "A flower, a love-it face and a thinking face",
-    "answerOptions": [
-      { "text": "Connecticut is a state.", "rationale": "Explanation: This is a fact. You can check it on a map.", "isCorrect": false },
-      { "text": "The sun comes up in the east.", "rationale": "Explanation: This is a fact. You can see it each morning.", "isCorrect": false },
-      { "text": "Yellow is the prettiest color for a flower.", "rationale": "Explanation: This is an opinion. Some people like red or pink more.", "isCorrect": true },
-      { "text": "There are 12 months in a year.", "rationale": "Explanation: This is a fact. You can count them on a calendar.", "isCorrect": false }
-    ]
-  },
-  {
-    "questionNumber": 16,
+    "questionNumber": 11,
     "question": "What are homophones?",
     "hint": "Think of 'eight' and 'ate.' Say them out loud.",
     "image": "img/questions/ela-homophone.svg",
@@ -208,7 +143,7 @@ const elaData = [
     ]
   },
   {
-    "questionNumber": 17,
+    "questionNumber": 12,
     "question": "What is the conflict in a story?",
     "hint": "Think: What goes wrong for the character?",
     "image": "img/questions/ela-conflict.svg",
@@ -221,7 +156,7 @@ const elaData = [
     ]
   },
   {
-    "questionNumber": 18,
+    "questionNumber": 13,
     "question": "What is the theme of a story?",
     "hint": "Think: What does the author want you to learn?",
     "image": "img/questions/ela-theme.svg",
@@ -234,7 +169,7 @@ const elaData = [
     ]
   },
   {
-    "questionNumber": 19,
+    "questionNumber": 14,
     "question": "What does point of view mean in a story?",
     "hint": "Does the story use 'I' and 'me'? Or does it use 'he' and 'she'?",
     "image": "img/questions/ela-point-of-view.svg",
@@ -247,7 +182,7 @@ const elaData = [
     ]
   },
   {
-    "questionNumber": 20,
+    "questionNumber": 15,
     "question": "What is a compound word?",
     "hint": "Think of 'rain' + 'bow' = 'rainbow.'",
     "image": "img/questions/ela-compound.svg",
@@ -260,7 +195,7 @@ const elaData = [
     ]
   },
   {
-    "questionNumber": 21,
+    "questionNumber": 16,
     "question": "A prefix is a part added to the start of a word. The word 'preheat' has the prefix 'pre.' What does 'pre' mean?",
     "hint": "Think about what you do to an oven when you bake.",
     "image": "img/questions/ela-prefix.svg",
@@ -273,7 +208,7 @@ const elaData = [
     ]
   },
   {
-    "questionNumber": 22,
+    "questionNumber": 17,
     "question": "A suffix is a part added to the end of a word. The word 'painful' has the suffix 'ful.' What does 'painful' mean?",
     "hint": "Think of 'helpful.' A helpful kid gives lots of help.",
     "image": "img/questions/ela-suffix.svg",
@@ -286,7 +221,7 @@ const elaData = [
     ]
   },
   {
-    "questionNumber": 23,
+    "questionNumber": 18,
     "question": "Who is the person telling the story to the reader?",
     "hint": "This voice tells you what happens and how the characters feel.",
     "image": "img/questions/ela-narrator.svg",
@@ -299,7 +234,7 @@ const elaData = [
     ]
   },
   {
-    "questionNumber": 24,
+    "questionNumber": 19,
     "question": "A play is a story that actors act out. How is a play different from a story in a book?",
     "hint": "Think about what the actors say. Think about how they know where to move.",
     "image": "img/questions/ela-play.svg",
@@ -312,7 +247,7 @@ const elaData = [
     ]
   },
   {
-    "questionNumber": 25,
+    "questionNumber": 20,
     "question": "Which kind of word must ALWAYS start with a capital letter?",
     "hint": "Think about proper nouns. A proper noun names one special person, place, or thing.",
     "image": "img/questions/ela-capital.svg",
@@ -325,7 +260,7 @@ const elaData = [
     ]
   },
   {
-    "questionNumber": 26,
+    "questionNumber": 21,
     "question": "What does a pronoun do in a sentence?",
     "hint": "Think of words like 'he,' 'she,' 'it,' and 'they.'",
     "image": "img/questions/ela-pronoun.svg",
@@ -338,7 +273,7 @@ const elaData = [
     ]
   },
   {
-    "questionNumber": 27,
+    "questionNumber": 22,
     "question": "How is a 'Right There' question different from an inference question?",
     "hint": "One answer is hidden. The other one is right in front of you!",
     "image": "img/questions/ela-right-there.svg",
@@ -348,6 +283,188 @@ const elaData = [
       { "text": "An inference answer is always on the first page.", "rationale": "Explanation: No. You can make an inference on any page.", "isCorrect": false },
       { "text": "A 'Right There' question is only for math.", "rationale": "Explanation: No. These are both kinds of reading questions.", "isCorrect": false },
       { "text": "They are the same thing.", "rationale": "Explanation: No. For one you find the words. For the other you figure it out from clues.", "isCorrect": false }
+    ]
+  },
+  {
+    "questionNumber": 23,
+    "question": "Which mark goes at the end of this sentence? 'Can I pet your puppy'",
+    "hint": "This sentence asks something.",
+    "image": "img/questions/ela-question-mark.svg",
+    "imageAlt": "Dog face",
+    "answerOptions": [
+      { "text": "A period ( . )", "rationale": "Explanation: A period ends a telling sentence. This sentence asks.", "isCorrect": false },
+      { "text": "A question mark ( ? )", "rationale": "Explanation: A question mark ends a sentence that asks. Can I pet your puppy?", "isCorrect": true },
+      { "text": "A comma ( , )", "rationale": "Explanation: A comma goes inside a sentence, not at the end.", "isCorrect": false },
+      { "text": "An exclamation point ( ! )", "rationale": "Explanation: An exclamation point shows a big feeling, like 'Wow!' This sentence asks.", "isCorrect": false }
+    ]
+  },
+  {
+    "questionNumber": 24,
+    "question": "The word can't is a contraction. It is two words squeezed into one. What two words make can't?",
+    "hint": "The little mark (') takes the place of a missing letter.",
+    "image": "img/questions/ela-contraction.svg",
+    "imageAlt": "Compression",
+    "answerOptions": [
+      { "text": "can it", "rationale": "Explanation: Can it does not mean the same thing. Can't means can not.", "isCorrect": false },
+      { "text": "could not", "rationale": "Explanation: Could not makes couldn't. That is a different word.", "isCorrect": false },
+      { "text": "cat ant", "rationale": "Explanation: Those are animals, silly! They do not make can't.", "isCorrect": false },
+      { "text": "can not", "rationale": "Explanation: Can't = can not. The little mark (') takes the place of the o.", "isCorrect": true }
+    ]
+  },
+  {
+    "questionNumber": 25,
+    "question": "A book tells true facts about real sharks. It has photos too. What kind of book is it?",
+    "hint": "Is it make-believe, or is it real?",
+    "image": "img/questions/ela-nonfiction.svg",
+    "imageAlt": "Shark",
+    "answerOptions": [
+      { "text": "Fiction", "rationale": "Explanation: Fiction is made up. This book is about real sharks.", "isCorrect": false },
+      { "text": "A poem", "rationale": "Explanation: A poem has lines that often rhyme. This book gives facts.", "isCorrect": false },
+      { "text": "Nonfiction", "rationale": "Explanation: Nonfiction is true. It gives real facts about real things.", "isCorrect": true },
+      { "text": "A fairy tale", "rationale": "Explanation: A fairy tale is make-believe, with magic. This book is true.", "isCorrect": false }
+    ]
+  },
+  {
+    "questionNumber": 26,
+    "question": "A book tells the true story of a real person's life. What kind of book is it?",
+    "hint": "Bio means life.",
+    "image": "img/questions/ela-biography.svg",
+    "imageAlt": "Baby and black rightwards arrow and woman",
+    "answerOptions": [
+      { "text": "A fable", "rationale": "Explanation: A fable is a made-up story with a lesson.", "isCorrect": false },
+      { "text": "A dictionary", "rationale": "Explanation: A dictionary tells what words mean.", "isCorrect": false },
+      { "text": "A comic book", "rationale": "Explanation: A comic tells a story in pictures.", "isCorrect": false },
+      { "text": "A biography", "rationale": "Explanation: A biography tells the true story of a real person's life.", "isCorrect": true }
+    ]
+  },
+  {
+    "questionNumber": 27,
+    "question": "A short story has talking animals. At the end, it teaches a lesson. What kind of story is it?",
+    "hint": "Think of the turtle and the rabbit in a race. Slow and steady wins!",
+    "image": "img/questions/ela-fable.svg",
+    "imageAlt": "Turtle and rabbit",
+    "answerOptions": [
+      { "text": "A fable", "rationale": "Explanation: A fable is a short story that teaches a lesson. It often has animals. The lesson is called the moral.", "isCorrect": true },
+      { "text": "A science book", "rationale": "Explanation: A science book gives true facts. Its animals do not talk.", "isCorrect": false },
+      { "text": "A news story", "rationale": "Explanation: A news story tells about real things that happened.", "isCorrect": false },
+      { "text": "A recipe", "rationale": "Explanation: A recipe tells how to cook food. Yum, but no lesson!", "isCorrect": false }
+    ]
+  },
+  {
+    "questionNumber": 28,
+    "question": "In a poem, the lines are put into groups. There is a space between the groups. What is one group of lines called?",
+    "hint": "In a story, a group of sentences is a paragraph. A poem has its own word.",
+    "image": "img/questions/ela-stanza.svg",
+    "imageAlt": "Memo",
+    "answerOptions": [
+      { "text": "A stanza", "rationale": "Explanation: A stanza is a group of lines in a poem. It is like a paragraph for poems.", "isCorrect": true },
+      { "text": "A chapter", "rationale": "Explanation: A chapter is a big part of a long book.", "isCorrect": false },
+      { "text": "A title", "rationale": "Explanation: A title is the name of the poem.", "isCorrect": false },
+      { "text": "A caption", "rationale": "Explanation: A caption tells about a picture.", "isCorrect": false }
+    ]
+  },
+  {
+    "questionNumber": 29,
+    "question": "Poems often rhyme. Rhyming words end with the same sound. Which two words rhyme?",
+    "hint": "Say each pair out loud. Listen to the end of each word.",
+    "image": "img/questions/ela-rhyming-words.svg",
+    "imageAlt": "Musical note",
+    "answerOptions": [
+      { "text": "cat and dog", "rationale": "Explanation: Cat and dog are both pets. But they end with different sounds.", "isCorrect": false },
+      { "text": "sun and moon", "rationale": "Explanation: Sun and moon are both in the sky. They do not rhyme.", "isCorrect": false },
+      { "text": "frog and log", "rationale": "Explanation: Frog and log both end with the -og sound. They rhyme!", "isCorrect": true },
+      { "text": "big and small", "rationale": "Explanation: Big and small are antonyms. They do not rhyme.", "isCorrect": false }
+    ]
+  },
+  {
+    "questionNumber": 30,
+    "question": "You find a hard word in a science book. Where in the book can you look up what it means?",
+    "hint": "This part is near the back. The words are in ABC order.",
+    "image": "img/questions/ela-glossary.svg",
+    "imageAlt": "Left-pointing magnifying glass",
+    "answerOptions": [
+      { "text": "The glossary", "rationale": "Explanation: The glossary is like a small dictionary at the back of a book. It tells what the hard words mean.", "isCorrect": true },
+      { "text": "The table of contents", "rationale": "Explanation: The table of contents is at the front. It shows the chapters and their page numbers.", "isCorrect": false },
+      { "text": "The cover", "rationale": "Explanation: The cover shows the title and a picture.", "isCorrect": false },
+      { "text": "The title page", "rationale": "Explanation: The title page shows the book's name and who wrote it.", "isCorrect": false }
+    ]
+  },
+  {
+    "questionNumber": 31,
+    "question": "A photo in a book has a short sentence right under it. The sentence tells about the photo. What is it called?",
+    "hint": "It helps you understand the picture.",
+    "image": "img/questions/ela-caption.svg",
+    "imageAlt": "Penguin",
+    "answerOptions": [
+      { "text": "A heading", "rationale": "Explanation: A heading sits above a section. It tells what the section is about.", "isCorrect": false },
+      { "text": "A glossary", "rationale": "Explanation: A glossary tells what hard words mean.", "isCorrect": false },
+      { "text": "A caption", "rationale": "Explanation: A caption is the words with a picture. It tells what the picture shows.", "isCorrect": true },
+      { "text": "A chapter", "rationale": "Explanation: A chapter is a big part of a book.", "isCorrect": false }
+    ]
+  },
+  {
+    "questionNumber": 32,
+    "question": "In a science book, some words are dark and thick. It is like they are shouting. Why are they printed that way?",
+    "hint": "The author wants you to notice these words.",
+    "image": "img/questions/ela-bold-words.svg",
+    "imageAlt": "Cheering megaphone",
+    "answerOptions": [
+      { "text": "The printer ran out of ink", "rationale": "Explanation: Silly! The dark print is on purpose.", "isCorrect": false },
+      { "text": "They are important words to learn", "rationale": "Explanation: Bold words are important. You can often find them in the glossary.", "isCorrect": true },
+      { "text": "They are spelled wrong", "rationale": "Explanation: Bold words are spelled right. They are just important.", "isCorrect": false },
+      { "text": "They are names of people", "rationale": "Explanation: Names start with capital letters. Bold print is for important words.", "isCorrect": false }
+    ]
+  },
+  {
+    "questionNumber": 33,
+    "question": "Dictionaries and glossaries put words in ABC order. Which list is in ABC order?",
+    "hint": "Look at the first letter of each word.",
+    "image": "img/questions/ela-abc-order.svg",
+    "imageAlt": "Input symbol for latin letters",
+    "answerOptions": [
+      { "text": "bee, ant, cat", "rationale": "Explanation: B comes after A. Bee cannot go first.", "isCorrect": false },
+      { "text": "cat, bee, ant", "rationale": "Explanation: This list is backwards: C, B, A.", "isCorrect": false },
+      { "text": "ant, cat, bee", "rationale": "Explanation: C comes after B. Cat cannot come before bee.", "isCorrect": false },
+      { "text": "ant, bee, cat", "rationale": "Explanation: A, B, C! Ant, bee, cat is in ABC order.", "isCorrect": true }
+    ]
+  },
+  {
+    "questionNumber": 34,
+    "question": "One cat, two cats. But one mouse, two what?",
+    "hint": "Some words do not just add -s. They change!",
+    "image": "img/questions/ela-plurals-that-change.svg",
+    "imageAlt": "Mouse face and mouse face",
+    "answerOptions": [
+      { "text": "mice", "rationale": "Explanation: One mouse, two mice! Some words change. One child, two children.", "isCorrect": true },
+      { "text": "mouses", "rationale": "Explanation: Mouses is not a word. Mouse changes to mice.", "isCorrect": false },
+      { "text": "mices", "rationale": "Explanation: Mices is not a word. Mice already means more than one.", "isCorrect": false },
+      { "text": "meese", "rationale": "Explanation: Meese is a silly word! The right word is mice.", "isCorrect": false }
+    ]
+  },
+  {
+    "questionNumber": 35,
+    "question": "Some words sound like the noise they name, like buzz and pop. Which word is like that?",
+    "hint": "Say it out loud. Does it sound like a noise?",
+    "image": "img/questions/ela-sound-words-onomatopoeia.svg",
+    "imageAlt": "Ear",
+    "answerOptions": [
+      { "text": "Happy", "rationale": "Explanation: Happy is a feeling. It does not sound like a noise.", "isCorrect": false },
+      { "text": "Table", "rationale": "Explanation: Table is a thing. It does not make a sound.", "isCorrect": false },
+      { "text": "Boom", "rationale": "Explanation: Boom sounds like a loud noise! Words like this have a big, fun name: onomatopoeia.", "isCorrect": true },
+      { "text": "Slowly", "rationale": "Explanation: Slowly tells how. It does not sound like a noise.", "isCorrect": false }
+    ]
+  },
+  {
+    "questionNumber": 36,
+    "question": "Mr. O says, 'I am so hungry I could eat a horse!' What does he mean?",
+    "hint": "Could a person really eat a whole horse?",
+    "image": "img/questions/ela-hyperbole.svg",
+    "imageAlt": "Horse face and fork and knife with plate",
+    "answerOptions": [
+      { "text": "He wants to eat a horse", "rationale": "Explanation: No way! He is stretching the truth to make a point.", "isCorrect": false },
+      { "text": "He is very, very hungry", "rationale": "Explanation: He is very hungry. Saying something much bigger than true is called hyperbole.", "isCorrect": true },
+      { "text": "He is not hungry at all", "rationale": "Explanation: He says he is SO hungry. He is not full.", "isCorrect": false },
+      { "text": "He has a pet horse", "rationale": "Explanation: He is talking about being hungry, not about a pet.", "isCorrect": false }
     ]
   }
 ];

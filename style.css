@@ -65,7 +65,16 @@ body {
 .btn-geo { background-color: #0984e3; }      
 .btn-civics { background-color: #d63031; }   
 .btn-math { background-color: #192a56; }     
-.btn-ela { background-color: #c23616; }      
+.btn-ela { background-color: #c23616; }
+/* 📝 Test Words (11/26): a heading line, then 6 buttons — each quiz its own color */
+.tw-head { margin: 22px 0 4px; font-size: 22px; font-weight: 700; color: #2c3e50; }
+.tw-head span { display: block; font-size: 17px; font-weight: 500; color: #4f5a6b; }
+.btn-twmath1 { background-color: #00897b; }
+.btn-twmath2 { background-color: #3949ab; }
+.btn-twmath3 { background-color: #8e24aa; }
+.btn-twread1 { background-color: #2e7d32; }
+.btn-twread2 { background-color: #ad1457; }
+.btn-twread3 { background-color: #6d4c41; }
 
 .btn-submit { background-color: #27ae60; color: white; font-size: 21px; width: 100%; margin: 8px 0 0; padding: 12px 25px; }
 .btn-next { background-color: var(--theme, #0984e3); font-size: 21px; width: 100%; margin: 10px 0 0; padding: 12px 25px; }
@@ -81,6 +90,12 @@ body {
 #quiz-screen[data-subject="civics"] { --theme: #c0392b; --theme-dark: #922b21; --theme-soft: #fcebe9; }
 #quiz-screen[data-subject="math"]   { --theme: #6c3fc4; --theme-dark: #4f2b97; --theme-soft: #f0eafb; }
 #quiz-screen[data-subject="ela"]    { --theme: #c75c0c; --theme-dark: #9a4508; --theme-soft: #fdf0e5; }
+#quiz-screen[data-subject="twmath1"] { --theme: #00897b; --theme-dark: #00695c; --theme-soft: #e0f2f1; }
+#quiz-screen[data-subject="twmath2"] { --theme: #3949ab; --theme-dark: #283593; --theme-soft: #e8eaf6; }
+#quiz-screen[data-subject="twmath3"] { --theme: #8e24aa; --theme-dark: #6a1b9a; --theme-soft: #f3e5f5; }
+#quiz-screen[data-subject="twread1"] { --theme: #2e7d32; --theme-dark: #1b5e20; --theme-soft: #e8f5e9; }
+#quiz-screen[data-subject="twread2"] { --theme: #ad1457; --theme-dark: #880e4f; --theme-soft: #fce4ec; }
+#quiz-screen[data-subject="twread3"] { --theme: #6d4c41; --theme-dark: #4e342e; --theme-soft: #efebe9; }
 
 .quiz-banner {
     display: flex; align-items: center; gap: 16px;

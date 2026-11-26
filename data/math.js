@@ -1,45 +1,6 @@
 const mathData = [
   {
     "questionNumber": 1,
-    "question": "Some shapes can fold into two halves that match. What do we call the fold line?",
-    "hint": "Fold a paper in half. Do the two sides match?",
-    "image": "img/questions/math-symmetry.svg",
-    "imageAlt": "A heart with a dashed line down the middle",
-    "answerOptions": [
-      { "text": "A line of symmetry", "rationale": "Explanation: Fold on a line of symmetry. The two sides match.", "isCorrect": true },
-      { "text": "A parallel line", "rationale": "Explanation: Parallel lines are two lines that never touch.", "isCorrect": false },
-      { "text": "A perimeter", "rationale": "Explanation: Perimeter is the length all the way around a shape.", "isCorrect": false },
-      { "text": "An intersecting line", "rationale": "Explanation: Intersecting lines cross each other.", "isCorrect": false }
-    ]
-  },
-  {
-    "questionNumber": 2,
-    "question": "You walk all the way around the edge of a park. What are you measuring?",
-    "hint": "You go around the outside. You do not go in the middle.",
-    "image": "img/questions/math-perimeter.svg",
-    "imageAlt": "A path going all the way around the edge of a park",
-    "answerOptions": [
-      { "text": "The perimeter", "rationale": "Explanation: Perimeter is the length all the way around the outside.", "isCorrect": true },
-      { "text": "The area", "rationale": "Explanation: Area is the flat space inside a shape.", "isCorrect": false },
-      { "text": "The volume", "rationale": "Explanation: Volume is how much a box or cup can hold.", "isCorrect": false },
-      { "text": "The symmetry", "rationale": "Explanation: Symmetry is about two halves that match.", "isCorrect": false }
-    ]
-  },
-  {
-    "questionNumber": 3,
-    "question": "You want to cover a whole floor with a rug. What are you measuring?",
-    "hint": "The rug covers the inside of the floor. It is not just the edge.",
-    "image": "img/questions/math-area.svg",
-    "imageAlt": "A floor covered with squares",
-    "answerOptions": [
-      { "text": "The area", "rationale": "Explanation: Area is the flat space inside a shape.", "isCorrect": true },
-      { "text": "The perimeter", "rationale": "Explanation: Perimeter is only the edge around the outside.", "isCorrect": false },
-      { "text": "The length", "rationale": "Explanation: Length is just one side.", "isCorrect": false },
-      { "text": "The width", "rationale": "Explanation: Width is just how wide it is.", "isCorrect": false }
-    ]
-  },
-  {
-    "questionNumber": 4,
     "question": "A fraction shows part of a whole, like 3/4. What do we call the top number?",
     "hint": "The top number tells how many parts you have.",
     "image": "img/questions/math-numerator.svg",
@@ -52,7 +13,7 @@ const mathData = [
     ]
   },
   {
-    "questionNumber": 5,
+    "questionNumber": 2,
     "question": "A fraction shows part of a whole, like 3/4. What do we call the bottom number?",
     "hint": "The bottom number tells how many equal parts make the whole.",
     "image": "img/questions/math-denominator.svg",
@@ -65,7 +26,7 @@ const mathData = [
     ]
   },
   {
-    "questionNumber": 6,
+    "questionNumber": 3,
     "question": "How many days are in one week?",
     "hint": "Count the days: Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday.",
     "image": "img/questions/math-week.svg",
@@ -78,7 +39,7 @@ const mathData = [
     ]
   },
   {
-    "questionNumber": 7,
+    "questionNumber": 4,
     "question": "Most years have the same number of days. How many?",
     "hint": "It is the time it takes Earth to go all the way around the Sun.",
     "answerOptions": [
@@ -89,7 +50,7 @@ const mathData = [
     ]
   },
   {
-    "questionNumber": 8,
+    "questionNumber": 5,
     "question": "How many weeks are in one year?",
     "hint": "A year has 365 days. A week has 7 days. How many groups of 7 fit?",
     "answerOptions": [
@@ -100,7 +61,7 @@ const mathData = [
     ]
   },
   {
-    "questionNumber": 9,
+    "questionNumber": 6,
     "question": "How many seconds are in one minute?",
     "hint": "Watch the fast hand on a clock. Count the ticks as it goes all the way around.",
     "image": "img/questions/math-clock-seconds.svg",
@@ -113,7 +74,7 @@ const mathData = [
     ]
   },
   {
-    "questionNumber": 10,
+    "questionNumber": 7,
     "question": "How many minutes are in one hour?",
     "hint": "It is the same number as the seconds in one minute.",
     "image": "img/questions/math-clock.svg",
@@ -126,59 +87,7 @@ const mathData = [
     ]
   },
   {
-    "questionNumber": 11,
-    "question": "You add two numbers. What is the math word for the answer?",
-    "hint": "Look at 5 + 4 = 9. Which word means the answer when you add?",
-    "image": "img/questions/math-sum.svg",
-    "imageAlt": "5 plus 4 equals 9, with the 9 circled",
-    "answerOptions": [
-      { "text": "The sum", "rationale": "Explanation: When you add, the answer is the sum. 5 + 4 = 9, so 9 is the sum.", "isCorrect": true },
-      { "text": "The difference", "rationale": "Explanation: The difference is the answer when you subtract.", "isCorrect": false },
-      { "text": "The product", "rationale": "Explanation: The product is the answer when you multiply.", "isCorrect": false },
-      { "text": "The quotient", "rationale": "Explanation: The quotient is the answer when you divide.", "isCorrect": false }
-    ]
-  },
-  {
-    "questionNumber": 12,
-    "question": "You subtract one number from another. What is the math word for the answer?",
-    "hint": "Look at 9 − 4 = 5. Which word means the answer when you take away?",
-    "image": "img/questions/math-difference.svg",
-    "imageAlt": "9 minus 4 equals 5, with the 5 circled",
-    "answerOptions": [
-      { "text": "The difference", "rationale": "Explanation: When you subtract, the answer is the difference. 9 − 4 = 5, so 5 is the difference.", "isCorrect": true },
-      { "text": "The sum", "rationale": "Explanation: The sum is the answer when you add.", "isCorrect": false },
-      { "text": "The product", "rationale": "Explanation: The product is the answer when you multiply.", "isCorrect": false },
-      { "text": "The quotient", "rationale": "Explanation: The quotient is the answer when you divide.", "isCorrect": false }
-    ]
-  },
-  {
-    "questionNumber": 13,
-    "question": "You multiply two numbers. What is the math word for the answer?",
-    "hint": "Look at 3 × 4 = 12. Which word means the answer when you multiply?",
-    "image": "img/questions/math-product.svg",
-    "imageAlt": "3 times 4 equals 12, with the 12 circled",
-    "answerOptions": [
-      { "text": "The product", "rationale": "Explanation: When you multiply, the answer is the product. 3 × 4 = 12, so 12 is the product.", "isCorrect": true },
-      { "text": "The difference", "rationale": "Explanation: The difference is the answer when you subtract.", "isCorrect": false },
-      { "text": "The sum", "rationale": "Explanation: The sum is the answer when you add.", "isCorrect": false },
-      { "text": "The quotient", "rationale": "Explanation: The quotient is the answer when you divide.", "isCorrect": false }
-    ]
-  },
-  {
-    "questionNumber": 14,
-    "question": "You divide one number by another. What is the math word for the answer?",
-    "hint": "Look at 12 ÷ 3 = 4. Which word means the answer when you divide?",
-    "image": "img/questions/math-quotient.svg",
-    "imageAlt": "12 divided by 3 equals 4, with the 4 circled",
-    "answerOptions": [
-      { "text": "The quotient", "rationale": "Explanation: When you divide, the answer is the quotient. 12 ÷ 3 = 4, so 4 is the quotient.", "isCorrect": true },
-      { "text": "The product", "rationale": "Explanation: The product is the answer when you multiply.", "isCorrect": false },
-      { "text": "The difference", "rationale": "Explanation: The difference is the answer when you subtract.", "isCorrect": false },
-      { "text": "The sum", "rationale": "Explanation: The sum is the answer when you add.", "isCorrect": false }
-    ]
-  },
-  {
-    "questionNumber": 15,
+    "questionNumber": 8,
     "question": "One day has 24 hours. How many hours are in two days?",
     "hint": "Add 24 two times.",
     "answerOptions": [
@@ -189,7 +98,7 @@ const mathData = [
     ]
   },
   {
-    "questionNumber": 16,
+    "questionNumber": 9,
     "question": "How many inches are in one foot?",
     "hint": "Look at a ruler. Count the big numbers on it.",
     "image": "img/questions/math-ruler.svg",
@@ -202,7 +111,7 @@ const mathData = [
     ]
   },
   {
-    "questionNumber": 17,
+    "questionNumber": 10,
     "question": "How many feet are in one yard?",
     "hint": "A yardstick is the same as some rulers in a row. Each ruler is 1 foot. How many rulers?",
     "image": "img/questions/math-yardstick.svg",
@@ -215,7 +124,7 @@ const mathData = [
     ]
   },
   {
-    "questionNumber": 18,
+    "questionNumber": 11,
     "question": "How many ounces are in one pound?",
     "hint": "A pound has more ounces than a foot has inches. A foot has 12 inches.",
     "answerOptions": [
@@ -226,7 +135,7 @@ const mathData = [
     ]
   },
   {
-    "questionNumber": 19,
+    "questionNumber": 12,
     "question": "How many centimeters are in one meter?",
     "hint": "Centi is like cents. How many cents make one dollar?",
     "answerOptions": [
@@ -237,7 +146,7 @@ const mathData = [
     ]
   },
   {
-    "questionNumber": 20,
+    "questionNumber": 13,
     "question": "How many meters are in one kilometer?",
     "hint": "Kilo means a very big number. A kilometer is a long walk.",
     "answerOptions": [
@@ -248,72 +157,7 @@ const mathData = [
     ]
   },
   {
-    "questionNumber": 21,
-    "question": "We measure angles in degrees. This angle looks like an L. It is 90 degrees. What is it called?",
-    "hint": "Look at the corner of a sheet of paper.",
-    "image": "img/questions/math-angle-right.svg",
-    "imageAlt": "A square corner angle",
-    "answerOptions": [
-      { "text": "A right angle", "rationale": "Explanation: A right angle is 90 degrees. It is like the corner of a room.", "isCorrect": true },
-      { "text": "An acute angle", "rationale": "Explanation: An acute angle is smaller than 90 degrees.", "isCorrect": false },
-      { "text": "An obtuse angle", "rationale": "Explanation: An obtuse angle is wider than 90 degrees.", "isCorrect": false },
-      { "text": "A straight angle", "rationale": "Explanation: A straight angle is a flat line. It is 180 degrees.", "isCorrect": false }
-    ]
-  },
-  {
-    "questionNumber": 22,
-    "question": "An angle is smaller than 90 degrees. What is it called?",
-    "hint": "Think of it as a small, cute angle.",
-    "image": "img/questions/math-angle-acute.svg",
-    "imageAlt": "A small, narrow angle",
-    "answerOptions": [
-      { "text": "An acute angle", "rationale": "Explanation: An acute angle is sharp. It is smaller than 90 degrees.", "isCorrect": true },
-      { "text": "An obtuse angle", "rationale": "Explanation: An obtuse angle is bigger than 90 degrees.", "isCorrect": false },
-      { "text": "A right angle", "rationale": "Explanation: A right angle is 90 degrees, not smaller.", "isCorrect": false },
-      { "text": "A reflex angle", "rationale": "Explanation: A reflex angle is bigger than 180 degrees.", "isCorrect": false }
-    ]
-  },
-  {
-    "questionNumber": 23,
-    "question": "An angle is wider than a right angle. It is more than 90 degrees. What is it called?",
-    "hint": "This angle is wide open, like a book laid back.",
-    "image": "img/questions/math-angle-obtuse.svg",
-    "imageAlt": "A wide-open angle",
-    "answerOptions": [
-      { "text": "An obtuse angle", "rationale": "Explanation: An obtuse angle is wide. It is more than 90 degrees.", "isCorrect": true },
-      { "text": "An acute angle", "rationale": "Explanation: An acute angle is smaller than 90 degrees.", "isCorrect": false },
-      { "text": "A right angle", "rationale": "Explanation: A right angle is 90 degrees, not more.", "isCorrect": false },
-      { "text": "A triangle", "rationale": "Explanation: A triangle is a shape, not one angle.", "isCorrect": false }
-    ]
-  },
-  {
-    "questionNumber": 24,
-    "question": "Two lines stay the same space apart. They never cross or touch, like train tracks. What are they called?",
-    "hint": "Look at the words. Which one has two lines side by side in it, like ll?",
-    "image": "img/questions/math-parallel.svg",
-    "imageAlt": "Two lines side by side, like train tracks",
-    "answerOptions": [
-      { "text": "Parallel lines", "rationale": "Explanation: Parallel lines go the same way. They never cross.", "isCorrect": true },
-      { "text": "Perpendicular lines", "rationale": "Explanation: Perpendicular lines cross. They make a 90-degree angle.", "isCorrect": false },
-      { "text": "Intersecting lines", "rationale": "Explanation: Intersecting lines cross each other.", "isCorrect": false },
-      { "text": "Vertical lines", "rationale": "Explanation: Vertical just means the lines go up and down.", "isCorrect": false }
-    ]
-  },
-  {
-    "questionNumber": 25,
-    "question": "Two lines cross. They make a 90-degree right angle. What are they called?",
-    "hint": "They make a shape like a + sign or a T.",
-    "image": "img/questions/math-perpendicular.svg",
-    "imageAlt": "Two lines that cross to make a square corner",
-    "answerOptions": [
-      { "text": "Perpendicular lines", "rationale": "Explanation: Perpendicular lines cross and make four right angles.", "isCorrect": true },
-      { "text": "Parallel lines", "rationale": "Explanation: Parallel lines never cross.", "isCorrect": false },
-      { "text": "Straight lines", "rationale": "Explanation: All lines are straight. That word does not tell how they cross.", "isCorrect": false },
-      { "text": "Horizontal lines", "rationale": "Explanation: Horizontal just means the lines go left and right.", "isCorrect": false }
-    ]
-  },
-  {
-    "questionNumber": 26,
+    "questionNumber": 14,
     "question": "How many sides does a triangle have?",
     "hint": "Think of a tricycle. How many wheels does it have?",
     "image": "img/questions/math-triangle.svg",
@@ -326,7 +170,7 @@ const mathData = [
     ]
   },
   {
-    "questionNumber": 27,
+    "questionNumber": 15,
     "question": "A square has 4 sides. So does a rectangle. What do we call ANY closed shape with 4 sides?",
     "hint": "Quad means four. Look for that word part.",
     "image": "img/questions/math-quads.svg",
@@ -339,7 +183,7 @@ const mathData = [
     ]
   },
   {
-    "questionNumber": 28,
+    "questionNumber": 16,
     "question": "How many sides does a pentagon have?",
     "hint": "Home plate in baseball is a pentagon. Picture it and count the sides.",
     "image": "img/questions/math-pentagon.svg",
@@ -352,7 +196,7 @@ const mathData = [
     ]
   },
   {
-    "questionNumber": 29,
+    "questionNumber": 17,
     "question": "How many sides does a hexagon have?",
     "hint": "Hexagon has an X in it. Which number word also has an X?",
     "image": "img/questions/math-hexagon.svg",
@@ -365,7 +209,7 @@ const mathData = [
     ]
   },
   {
-    "questionNumber": 30,
+    "questionNumber": 18,
     "question": "How many sides does an octagon have?",
     "hint": "Think of an octopus. How many legs does it have?",
     "image": "img/questions/math-octagon.svg",
@@ -378,7 +222,7 @@ const mathData = [
     ]
   },
   {
-    "questionNumber": 31,
+    "questionNumber": 19,
     "question": "A triangle has ALL three sides the same length. What is it called?",
     "hint": "Listen for a word that sounds like equal.",
     "image": "img/questions/math-tri-equilateral.svg",
@@ -391,7 +235,7 @@ const mathData = [
     ]
   },
   {
-    "questionNumber": 32,
+    "questionNumber": 20,
     "question": "A triangle has exactly TWO sides the same length. What is it called?",
     "hint": "It is not the one with all 3 sides the same. It is not the one with no sides the same.",
     "image": "img/questions/math-tri-isosceles.svg",
@@ -404,7 +248,7 @@ const mathData = [
     ]
   },
   {
-    "questionNumber": 33,
+    "questionNumber": 21,
     "question": "A triangle has NO sides the same length. What is it called?",
     "hint": "Every side is a different size. Which name is left?",
     "image": "img/questions/math-tri-scalene.svg",
@@ -414,6 +258,149 @@ const mathData = [
       { "text": "An equilateral triangle", "rationale": "Explanation: An equilateral triangle has all sides the same.", "isCorrect": false },
       { "text": "An isosceles triangle", "rationale": "Explanation: An isosceles triangle has 2 sides the same.", "isCorrect": false },
       { "text": "A pentagon", "rationale": "Explanation: A pentagon has 5 sides. It is not a triangle.", "isCorrect": false }
+    ]
+  },
+  {
+    "questionNumber": 22,
+    "question": "You find a quarter under the couch. Lucky you! How many cents is a quarter worth?",
+    "hint": "Four of these coins make one dollar.",
+    "image": "img/questions/math-quarter-25-cents.svg",
+    "imageAlt": "Couch and lamp and coin",
+    "answerOptions": [
+      { "text": "10 cents", "rationale": "Explanation: 10 cents is a dime. A quarter is worth more.", "isCorrect": false },
+      { "text": "5 cents", "rationale": "Explanation: 5 cents is a nickel. A quarter is worth more.", "isCorrect": false },
+      { "text": "25 cents", "rationale": "Explanation: A quarter is worth 25 cents. 4 quarters make one dollar.", "isCorrect": true },
+      { "text": "50 cents", "rationale": "Explanation: 50 cents is 2 quarters. One quarter is 25 cents.", "isCorrect": false }
+    ]
+  },
+  {
+    "questionNumber": 23,
+    "question": "A piggy bank has only dimes in it. How many dimes make one dollar?",
+    "hint": "One dime is 10 cents. One dollar is 100 cents.",
+    "image": "img/questions/math-dimes-in-a-dollar.svg",
+    "imageAlt": "Pig face and coin",
+    "answerOptions": [
+      { "text": "10 dimes", "rationale": "Explanation: 10 dimes × 10 cents = 100 cents. That is one dollar!", "isCorrect": true },
+      { "text": "4 dimes", "rationale": "Explanation: 4 quarters make a dollar. 4 dimes are only 40 cents.", "isCorrect": false },
+      { "text": "100 dimes", "rationale": "Explanation: 100 pennies make a dollar. 100 dimes would be 10 dollars!", "isCorrect": false },
+      { "text": "5 dimes", "rationale": "Explanation: 5 dimes are only 50 cents. That is half a dollar.", "isCorrect": false }
+    ]
+  },
+  {
+    "questionNumber": 24,
+    "question": "A big bottle of water holds 1 liter. How many milliliters is that?",
+    "hint": "Milli means tiny. It takes a LOT of them to fill a liter.",
+    "image": "img/questions/math-1-liter-1-000-milliliters.svg",
+    "imageAlt": "Droplet",
+    "answerOptions": [
+      { "text": "10", "rationale": "Explanation: 10 milliliters is about 2 small spoons. A liter is much more.", "isCorrect": false },
+      { "text": "100", "rationale": "Explanation: 100 is less than half a cup. A liter is much more.", "isCorrect": false },
+      { "text": "1,000,000", "rationale": "Explanation: That is way too much. It would fill a bathtub!", "isCorrect": false },
+      { "text": "1,000", "rationale": "Explanation: 1 liter is 1,000 milliliters. It is like 1 kilometer is 1,000 meters.", "isCorrect": true }
+    ]
+  },
+  {
+    "questionNumber": 25,
+    "question": "Milk comes in big gallon jugs and small quart cartons. How many quarts fill 1 gallon?",
+    "hint": "The word quart sounds like quarter. A quarter is 1 of 4 equal parts.",
+    "image": "img/questions/math-4-quarts-1-gallon.svg",
+    "imageAlt": "Glass of milk",
+    "answerOptions": [
+      { "text": "2 quarts", "rationale": "Explanation: 2 quarts are only half a gallon.", "isCorrect": false },
+      { "text": "4 quarts", "rationale": "Explanation: 4 quarts = 1 gallon. A quart is a quarter of a gallon!", "isCorrect": true },
+      { "text": "10 quarts", "rationale": "Explanation: 10 quarts are more than 2 gallons. Too many!", "isCorrect": false },
+      { "text": "2 cups", "rationale": "Explanation: 2 cups make 1 pint. Cups are small. A gallon is big.", "isCorrect": false }
+    ]
+  },
+  {
+    "questionNumber": 26,
+    "question": "A paper clip weighs about 1 gram. A big bottle of water weighs about 1 kilogram. How many grams make 1 kilogram?",
+    "hint": "Think about kilometers. How many meters are in 1 kilometer?",
+    "image": "img/questions/math-1-kilogram-1-000-grams.svg",
+    "imageAlt": "Paperclip",
+    "answerOptions": [
+      { "text": "100", "rationale": "Explanation: 100 grams is like 100 paper clips. A kilogram is more.", "isCorrect": false },
+      { "text": "10", "rationale": "Explanation: 10 grams is like 10 paper clips. That is very light.", "isCorrect": false },
+      { "text": "12", "rationale": "Explanation: 12 goes with inches in a foot, not grams.", "isCorrect": false },
+      { "text": "1,000", "rationale": "Explanation: 1 kilogram is 1,000 grams. Kilo means 1,000, like in kilometer.", "isCorrect": true }
+    ]
+  },
+  {
+    "questionNumber": 27,
+    "question": "Your birthday comes once a year. How many months are in one year?",
+    "hint": "Start with January. Count until you get to December.",
+    "image": "img/questions/math-12-months-in-a-year.svg",
+    "imageAlt": "Birthday cake",
+    "answerOptions": [
+      { "text": "7 months", "rationale": "Explanation: 7 is the number of days in a week.", "isCorrect": false },
+      { "text": "12 months", "rationale": "Explanation: 12 months make one year, from January to December.", "isCorrect": true },
+      { "text": "52 months", "rationale": "Explanation: 52 is the number of weeks in a year.", "isCorrect": false },
+      { "text": "365 months", "rationale": "Explanation: 365 is the number of days in a year.", "isCorrect": false }
+    ]
+  },
+  {
+    "questionNumber": 28,
+    "question": "You eat breakfast at 7 o'clock in the morning. How do we write that time?",
+    "hint": "Morning times use the letter that comes first in the ABCs.",
+    "image": "img/questions/math-a-m-and-p-m.svg",
+    "imageAlt": "Pancakes and alarm clock",
+    "answerOptions": [
+      { "text": "7:00 a.m.", "rationale": "Explanation: a.m. is for the hours from midnight to noon. Breakfast at 7 is a.m.", "isCorrect": true },
+      { "text": "7:00 p.m.", "rationale": "Explanation: p.m. is for after noon. 7:00 p.m. is in the evening, near bedtime.", "isCorrect": false },
+      { "text": "7:00 noon", "rationale": "Explanation: Noon is 12:00, the middle of the day. It is not 7:00.", "isCorrect": false },
+      { "text": "70:00", "rationale": "Explanation: Clocks do not show 70:00. A clock has only 12 hours.", "isCorrect": false }
+    ]
+  },
+  {
+    "questionNumber": 29,
+    "question": "Recess is half an hour long. How many minutes is half an hour?",
+    "hint": "One hour is 60 minutes. Cut it in half.",
+    "image": "img/questions/math-half-an-hour-30-minutes.svg",
+    "imageAlt": "A picture and alarm clock",
+    "answerOptions": [
+      { "text": "60 minutes", "rationale": "Explanation: 60 minutes is a whole hour. Half an hour is less.", "isCorrect": false },
+      { "text": "30 minutes", "rationale": "Explanation: Half of 60 is 30. So half an hour is 30 minutes.", "isCorrect": true },
+      { "text": "15 minutes", "rationale": "Explanation: 15 minutes is a quarter hour. Half an hour is more.", "isCorrect": false },
+      { "text": "50 minutes", "rationale": "Explanation: 50 is not half of 60. 30 + 30 = 60.", "isCorrect": false }
+    ]
+  },
+  {
+    "questionNumber": 30,
+    "question": "A million is a HUGE number! Which one is one million?",
+    "hint": "Count the commas. One million has two.",
+    "image": "img/questions/math-one-million.svg",
+    "imageAlt": "Shocked face with exploding head",
+    "answerOptions": [
+      { "text": "1,000", "rationale": "Explanation: 1,000 is one thousand. That is much smaller.", "isCorrect": false },
+      { "text": "100,000", "rationale": "Explanation: 100,000 is one hundred thousand. Close, but too small.", "isCorrect": false },
+      { "text": "1,000,000", "rationale": "Explanation: 1,000,000 is one million. It has 6 zeros!", "isCorrect": true },
+      { "text": "10,000,000", "rationale": "Explanation: 10,000,000 is ten million. That is too big.", "isCorrect": false }
+    ]
+  },
+  {
+    "questionNumber": 31,
+    "question": "An even number can be split into 2 equal groups, with nothing left. Which number is even?",
+    "hint": "Try to share that many cookies between 2 friends.",
+    "image": "img/questions/math-even-numbers.svg",
+    "imageAlt": "Cookie",
+    "answerOptions": [
+      { "text": "7", "rationale": "Explanation: 7 cookies: each friend gets 3, and 1 is left over. So 7 is odd.", "isCorrect": false },
+      { "text": "13", "rationale": "Explanation: 13 is odd. 6 and 6 make 12, with 1 left over.", "isCorrect": false },
+      { "text": "14", "rationale": "Explanation: 14 is even. Each friend gets 7, with none left over. Even numbers end in 0, 2, 4, 6 or 8.", "isCorrect": true },
+      { "text": "9", "rationale": "Explanation: 9 is odd. 4 and 4 make 8, with 1 left over.", "isCorrect": false }
+    ]
+  },
+  {
+    "questionNumber": 32,
+    "question": "A skater spins all the way around one time. That is a full turn. How many degrees is a full turn?",
+    "hint": "A right angle is 90 degrees. A full turn has 4 right angles in it.",
+    "image": "img/questions/math-a-full-turn-360-degrees.svg",
+    "imageAlt": "Ice skate",
+    "answerOptions": [
+      { "text": "90 degrees", "rationale": "Explanation: 90 degrees is a quarter turn. That is a right angle.", "isCorrect": false },
+      { "text": "180 degrees", "rationale": "Explanation: 180 degrees is a half turn. The skater would face the back.", "isCorrect": false },
+      { "text": "100 degrees", "rationale": "Explanation: 100 degrees is not a turn we use. It sounds like a hot day!", "isCorrect": false },
+      { "text": "360 degrees", "rationale": "Explanation: 360 degrees is a full turn. That is why a full spin is called a 360!", "isCorrect": true }
     ]
   }
 ];

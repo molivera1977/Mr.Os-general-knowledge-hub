@@ -315,5 +315,109 @@ const civicsData = [
       { "text": "The Pentagon", "rationale": "Explanation: The Pentagon is where our military leaders work. The President does not live there.", "isCorrect": false },
       { "text": "The Empire State Building", "rationale": "Explanation: This is a tall building in New York City. The President does not live there.", "isCorrect": false }
     ]
+  },
+  {
+    "questionNumber": 26,
+    "question": "Each morning, we stand and face the flag. We put a hand on our heart and say a promise. What is it called?",
+    "hint": "It is a promise to be loyal to our country.",
+    "image": "img/questions/civ-pledge-of-allegiance.svg",
+    "imageAlt": "The United States flag",
+    "answerOptions": [
+      { "text": "The Pledge of Allegiance", "rationale": "Explanation: The Pledge of Allegiance is our promise to be loyal to the flag and our country.", "isCorrect": true },
+      { "text": "The Bill of Rights", "rationale": "Explanation: The Bill of Rights lists our rights. It is not a promise we say.", "isCorrect": false },
+      { "text": "The national anthem", "rationale": "Explanation: The national anthem is a song. The pledge is a promise we say.", "isCorrect": false },
+      { "text": "The class rules", "rationale": "Explanation: Class rules tell us how to act in class. We do not say them to the flag.", "isCorrect": false }
+    ]
+  },
+  {
+    "questionNumber": 27,
+    "question": "Our country's song is called the national anthem. We sing it before big games. What is its name?",
+    "hint": "The flag has stars. The song's name has a star too!",
+    "image": "img/questions/civ-national-anthem.svg",
+    "imageAlt": "Stadium",
+    "answerOptions": [
+      { "text": "Twinkle, Twinkle, Little Star", "rationale": "Explanation: This is a song for little kids. It is not our country's song.", "isCorrect": false },
+      { "text": "The Star-Spangled Banner", "rationale": "Explanation: The Star-Spangled Banner is our national anthem. It is a song about our flag.", "isCorrect": true },
+      { "text": "Happy Birthday", "rationale": "Explanation: Happy Birthday is a party song!", "isCorrect": false },
+      { "text": "America the Beautiful", "rationale": "Explanation: This song is about our country. But it is not the national anthem.", "isCorrect": false }
+    ]
+  },
+  {
+    "questionNumber": 28,
+    "question": "Our country has a national bird. It is a big, strong bird with a white head. What is it?",
+    "hint": "Its name makes it sound like it has no hair!",
+    "image": "img/questions/civ-bald-eagle.svg",
+    "imageAlt": "The United States flag and bird",
+    "answerOptions": [
+      { "text": "The robin", "rationale": "Explanation: A robin is a small bird with a red chest. It is not our national bird.", "isCorrect": false },
+      { "text": "The turkey", "rationale": "Explanation: A turkey is a big bird. But it is not our national bird.", "isCorrect": false },
+      { "text": "The owl", "rationale": "Explanation: An owl is a night bird. It is not our national bird.", "isCorrect": false },
+      { "text": "The bald eagle", "rationale": "Explanation: The bald eagle is our national bird. It stands for strength and freedom. It is not really bald. It has white feathers on its head!", "isCorrect": true }
+    ]
+  },
+  {
+    "questionNumber": 29,
+    "question": "A giant statue stands in New York. She holds a torch up high. What is her name?",
+    "hint": "Liberty means freedom.",
+    "image": "img/questions/civ-statue-of-liberty.svg",
+    "imageAlt": "Ferry",
+    "answerOptions": [
+      { "text": "The White House", "rationale": "Explanation: The White House is where the President lives. It is not a statue.", "isCorrect": false },
+      { "text": "Mount Rushmore", "rationale": "Explanation: Mount Rushmore has 4 Presidents' faces carved in rock.", "isCorrect": false },
+      { "text": "The Statue of Liberty", "rationale": "Explanation: The Statue of Liberty was a gift from France. She stands for freedom.", "isCorrect": true },
+      { "text": "The U.S. Capitol", "rationale": "Explanation: The Capitol is where Congress meets.", "isCorrect": false }
+    ]
+  },
+  {
+    "questionNumber": 30,
+    "question": "Congress makes our country's laws. Congress has 2 parts. What are they?",
+    "hint": "One part is called the House.",
+    "image": "img/questions/civ-senate-and-house.svg",
+    "imageAlt": "Classical building",
+    "answerOptions": [
+      { "text": "The Senate and the House of Representatives", "rationale": "Explanation: Congress is the Senate and the House of Representatives. Both vote on new laws.", "isCorrect": true },
+      { "text": "The Mayor and the Governor", "rationale": "Explanation: A mayor leads a city. A governor leads a state. They are not Congress.", "isCorrect": false },
+      { "text": "The White House and the Supreme Court", "rationale": "Explanation: The White House is the President's home. The Supreme Court is the top court.", "isCorrect": false },
+      { "text": "The North and the South", "rationale": "Explanation: North and south are directions, not parts of Congress.", "isCorrect": false }
+    ]
+  },
+  {
+    "questionNumber": 31,
+    "question": "The Senate is one part of Congress. How many senators does each state get?",
+    "hint": "Every state gets the same number. Big or small, it does not matter.",
+    "image": "img/questions/civ-2-senators-per-state.svg",
+    "imageAlt": "Ballot box with ballot",
+    "answerOptions": [
+      { "text": "1", "rationale": "Explanation: Each state gets more than 1.", "isCorrect": false },
+      { "text": "2", "rationale": "Explanation: Each state gets 2 senators. Connecticut has 2.", "isCorrect": true },
+      { "text": "50", "rationale": "Explanation: There are 50 states, not 50 senators for each state!", "isCorrect": false },
+      { "text": "100", "rationale": "Explanation: 100 is ALL the senators together. 50 states × 2 = 100.", "isCorrect": false }
+    ]
+  },
+  {
+    "questionNumber": 32,
+    "question": "Long ago, our state wrote one of the first plans for how to run a government. So Connecticut has a nickname. What is it?",
+    "hint": "Our country's most important paper is called the Constitution.",
+    "image": "img/questions/civ-the-constitution-state.svg",
+    "imageAlt": "Scroll",
+    "answerOptions": [
+      { "text": "The Sunshine State", "rationale": "Explanation: That is Florida.", "isCorrect": false },
+      { "text": "The Lone Star State", "rationale": "Explanation: That is Texas.", "isCorrect": false },
+      { "text": "The Golden State", "rationale": "Explanation: That is California.", "isCorrect": false },
+      { "text": "The Constitution State", "rationale": "Explanation: Connecticut is the Constitution State. Our plan was written long ago, in 1639.", "isCorrect": true }
+    ]
+  },
+  {
+    "questionNumber": 33,
+    "question": "The Declaration of Independence said we were free from England. Who wrote most of it?",
+    "hint": "His face is on the nickel.",
+    "image": "img/questions/civ-thomas-jefferson.svg",
+    "imageAlt": "Feather",
+    "answerOptions": [
+      { "text": "George Washington", "rationale": "Explanation: Washington led the army and was our first President. He did not write it.", "isCorrect": false },
+      { "text": "Abraham Lincoln", "rationale": "Explanation: Lincoln was born later, in 1809.", "isCorrect": false },
+      { "text": "Thomas Jefferson", "rationale": "Explanation: Jefferson wrote most of it in 1776. Later, he was our 3rd President.", "isCorrect": true },
+      { "text": "Ben Franklin", "rationale": "Explanation: Franklin helped fix some words. But Jefferson wrote most of it.", "isCorrect": false }
+    ]
   }
 ];

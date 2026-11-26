@@ -11,7 +11,7 @@
      name       '<student> #<order>' — order is the ms it was assigned (end of the list) or minus
                 that (front). The leaderboard read gives back ONE row per name, so every one comes back.
      sessionId  'GA-<ms assigned>-<n>'   one per assignment
-     form       the quiz: 'geography' | 'civics' | 'math' | 'ela' · 'None' = taken away
+     form       the quiz: 'geography' | 'civics' | 'math' | 'ela' | 'twmath1'…'twread3' (📝 Test Words) · 'None' = taken away
      score      the ms it was written (taking one away = a newer 'None' row with its name)
      percent    their score when they finished it (this page) · correct = 1 once finished
      done       true once they finish the quiz (this page)
@@ -33,7 +33,14 @@ window.GKAssign = (function () {
         geography: { icon: '🌍', name: 'Geography Quiz' },
         civics:    { icon: '🏛️', name: 'Civics and Government Quiz' },
         math:      { icon: '➕', name: 'Math Quiz' },
-        ela:       { icon: '📚', name: 'Language Arts Quiz' }
+        ela:       { icon: '📚', name: 'Language Arts Quiz' },
+        // 📝 Test Words (11/26)
+        twmath1:   { icon: '➕', name: 'Test Words: Question Words' },
+        twmath2:   { icon: '➕', name: 'Test Words: Numbers and Fractions' },
+        twmath3:   { icon: '➕', name: 'Test Words: Shapes and Measuring' },
+        twread1:   { icon: '📚', name: 'Test Words: Reading Questions' },
+        twread2:   { icon: '📚', name: 'Test Words: Author and Story' },
+        twread3:   { icon: '📚', name: 'Test Words: Writing and Research' }
     };
     const $ = id => document.getElementById(id);
     const wait = ms => new Promise(done => setTimeout(done, ms));
