@@ -175,7 +175,7 @@ const elaData = [
     "image": "img/questions/ela-point-of-view.svg",
     "imageAlt": "A girl saying I, me, my",
     "answerOptions": [
-      { "text": "Who is telling the story.", "rationale": "Explanation: Point of view tells who tells the story. It can be a character ('I') or someone outside ('he' or 'she').", "isCorrect": true },
+      { "text": "Who is telling the story.", "rationale": "Explanation: Point of view tells who tells the story. It can be a character ('I') or someone outside ('he' or 'she'). In nonfiction, the author's point of view is what the author thinks.", "isCorrect": true },
       { "text": "How much the book costs.", "rationale": "Explanation: That is the price.", "isCorrect": false },
       { "text": "The glasses the author wears to see.", "rationale": "Explanation: No. That is not what point of view means in reading.", "isCorrect": false },
       { "text": "What the reader thinks of the book.", "rationale": "Explanation: Point of view is about who tells the story. It is not about the reader.", "isCorrect": false }
@@ -248,7 +248,7 @@ const elaData = [
   },
   {
     "questionNumber": 20,
-    "question": "Which kind of word must ALWAYS start with a capital letter?",
+    "question": "Tests ask about capitalization. That means capital letters. Which kind of word must ALWAYS start with one?",
     "hint": "Think about proper nouns. A proper noun names one special person, place, or thing.",
     "image": "img/questions/ela-capital.svg",
     "imageAlt": "A big capital A and a small a",
