@@ -403,3 +403,11 @@ body {
     .assign-icon { font-size: 34px; }
 }
 @media print { .assign-banner, .assign-result { display: none !important; } }
+
+/* 👀 Take it as a student (11/27): the bar on the guest view it opens; the page makes room for it */
+.teach-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; display: flex; gap: 14px; align-items: center;
+    justify-content: center; flex-wrap: wrap; background: #2c3e50; color: #fff; padding: 8px 14px; font-size: 17px; font-weight: 600; }
+.teach-bar button { font: inherit; font-size: 17px; padding: 8px 18px; border-radius: 10px; border: none; background: #fff;
+    color: #2c3e50; cursor: pointer; }
+body.teach-on { padding-bottom: 72px; }
+@media print { .teach-bar { display: none; } }

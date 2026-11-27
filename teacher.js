@@ -20,13 +20,20 @@ const TEACHER_SUBJECTS = [
 ];
 
 let teacherSubject = 'geography';
+const TEACHER_PICK_KEY = 'gk_teacher_pick';   // sessionStorage: the quiz last picked (share.js keeps it for a teacher/admin guest)
+const TEACHER_BACK_KEY = 'gk_teacher_back';   // sessionStorage: '1' = out on a 👀 Take it trip from Teacher Mode (PIN given)
 
-function openTeacherMode() {
-    if (!window.SHARE_TEACHER) {   // the teacher/admin guest link opens it with no PIN (below)
+/* `pass`: coming back from 👀 Take it as a student (below) — no PIN this one time */
+function openTeacherMode(opts) {
+    const pass = !!(opts && opts.pass);
+    if (!window.SHARE_TEACHER && !pass) {   // the teacher/admin guest link opens it with no PIN (below)
         const pin = prompt("Teacher PIN:");
         if (pin === null) return;
         if (pin !== TEACHER_PIN) { alert("Incorrect PIN."); return; }
     }
+    let pick = '';
+    try { pick = sessionStorage.getItem(TEACHER_PICK_KEY) || ''; } catch (e) {}
+    if (TEACHER_SUBJECTS.some(s => s.key === pick)) teacherSubject = pick;   // the quiz they were on, in this tab
 
     document.getElementById('welcome-screen').style.display = 'none';
     document.getElementById('name-screen').style.display = 'none';   // it opens from the sign-in screen (11/20)
@@ -52,6 +59,7 @@ function renderTeacherTabs() {
         btn.textContent = `${label} (${(quizData[key] || []).length})`;
         btn.onclick = () => {
             teacherSubject = key;
+            try { sessionStorage.setItem(TEACHER_PICK_KEY, key); } catch (e) {}
             renderTeacherTabs();
             renderTeacherReview();
         };
@@ -74,6 +82,8 @@ function renderTeacherReview() {
     const label = TEACHER_SUBJECTS.find(s => s.key === teacherSubject).label;
     document.getElementById('teacher-count').textContent =
         `${label} — ${questions.length} questions (students see them in a random order)`;
+    // the button says which quiz it opens (buttons say where they go)
+    document.getElementById('teacher-try').textContent = `👀 Take ${label.replace(/^\S+\s+/, '')} as a student`;
 
     const list = document.getElementById('teacher-questions');
     list.innerHTML = '';
@@ -139,4 +149,58 @@ function guestPickSubject() {
             ['\u2705', 'Answer key', 'All 10 quizzes, every question: the right answer and why, and the hint. Printable.']
         ]
     };
+})();
+
+/* 👀 TAKE IT AS A STUDENT (Marcos 11/27, from Teacher Mode: "i should have a take it as a student mode") — Math Module
+   4's 👀 Try it as a student: the guest view (share.js: nothing is saved or sent, its own storage) on ?teach=<quiz>,
+   started at the first question the way a student starts it (shuffled, Ava, the hint, the why, the score), with a bar
+   at the bottom: "← Teacher Mode" comes back to Teacher Mode on the same quiz. With the PIN, that way back skips the PIN
+   ONCE — the pass is only for that trip, so a kid on the same Chromebook tab still needs the PIN afterwards. The
+   teacher/admin guest link keeps its own code all the way (it never needs the PIN). */
+function teacherTry() {
+    try {
+        sessionStorage.setItem(TEACHER_PICK_KEY, teacherSubject);
+        sessionStorage.setItem(TEACHER_BACK_KEY, '1');
+    } catch (e) {}
+    window.speechSynthesis.cancel();
+    location.href = `${location.pathname}${window.SHARE_LINK}&teach=${teacherSubject}`;
+}
+function backToTeacherMode() {
+    window.speechSynthesis.cancel();
+    location.href = `${location.pathname}${window.SHARE_TEACHER ? window.SHARE_LINK : ''}#teacher`;
+}
+/* The guest view a 👀 Take it link opens: that quiz at once, and the bar. Only in the guest view — a plain page with
+   ?teach= is the students' page as always (no skipping the sign-in). After share.js draws its cover (DOMContentLoaded). */
+(function teacherTrying() {
+    const key = new URLSearchParams(location.search).get('teach') || '';
+    if (!window.SHARE_MODE || !quizData[key] || !quizData[key].length) return;
+    const go = () => {
+        const bar = document.createElement('div');
+        bar.id = 'teach-bar';
+        bar.className = 'teach-bar';
+        const what = document.createElement('span');
+        what.textContent = '🧑‍🏫 Taking it as a student · nothing is saved';
+        const back = document.createElement('button');
+        back.type = 'button';
+        back.id = 'teach-back';
+        back.textContent = '← Teacher Mode';
+        back.onclick = backToTeacherMode;
+        bar.append(what, back);
+        document.body.appendChild(bar);
+        document.body.classList.add('teach-on');
+        startQuiz(key);
+    };
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
+})();
+/* Back from the trip (…#teacher): Teacher Mode on the quiz they were on — no PIN with the trip's pass, or on the
+   teacher/admin guest link; anyone else lands on the page as always. */
+(function teacherComeBack() {
+    if (location.hash !== '#teacher') return;
+    history.replaceState(null, '', location.pathname + location.search);
+    let pass = false;
+    try {
+        pass = sessionStorage.getItem(TEACHER_BACK_KEY) === '1';
+        sessionStorage.removeItem(TEACHER_BACK_KEY);
+    } catch (e) {}
+    if (window.SHARE_TEACHER || pass) openTeacherMode({ pass: true });
 })();
