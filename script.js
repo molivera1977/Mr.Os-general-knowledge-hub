@@ -5,6 +5,10 @@
  *           Google Sheet — see saving.js
  */
 
+// A refresh opens at the top of the page (Marcos 12/10, a picture of a refreshed page cut off at the top: "when i
+// refresh, why is it starting there … im referring to the spot on the page"; 12/11 "Yes, all 38"). Chrome otherwise
+// puts a refreshed page back near where it was scrolled.
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 const quizData = {
     geography: typeof geographyData !== 'undefined' ? geographyData : [],
     civics: typeof civicsData !== 'undefined' ? civicsData : [],
