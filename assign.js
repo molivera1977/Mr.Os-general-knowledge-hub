@@ -282,7 +282,7 @@ window.GKAssign = (function () {
             note.textContent = outcome ? `You have ${left} more from Mr. O.` : 'Mr. O gave you a quiz to do.';
         } else {
             home.textContent = '📚 Back to the Subjects';
-            note.textContent = 'Pick another quiz. You stay signed in.';
+            note.textContent = window.SHARE_MODE ? 'Pick another quiz.' : 'Pick another quiz. You stay signed in.';   // a guest never signs in (12/12)
         }
     }
 
